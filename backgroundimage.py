@@ -10,12 +10,12 @@ pygame.display.set_caption("Adding Background and Images")
 
 # Load and scale images
 bg = pygame.transform.scale(
-    pygame.image.load("bg_flower.jpeg").convert(),
+    pygame.image.load("bg_snow.jpg").convert(),
     (SCREEN_WIDTH, SCREEN_HEIGHT)
 )
 
 penguin_image = pygame.transform.scale(
-    pygame.image.load("penguin.jpeg").convert_alpha(),
+    pygame.image.load("peng.jpeg").convert_alpha(),
     (100, 100)
 )
 
@@ -26,7 +26,7 @@ penguin_rect = penguin_image.get_rect(
 
 # Initialize font and text
 font = pygame.font.Font(None, 32)
-text = font.render("Hello, Penguin!", True, pygame.Color("blue"))
+text = font.render("Hello, I'm Penguin!", True, pygame.Color("blue"))
 text_rect = text.get_rect(
     center=(SCREEN_WIDTH // 2, SCREEN_HEIGHT // 2 + 30)
 )
